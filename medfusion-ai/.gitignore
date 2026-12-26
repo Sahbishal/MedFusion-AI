@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.state/
+.env
+data/raw/*
+data/processed/*
+checkpoints/*
+!data/raw/.gitkeep
+!checkpoints/.gitkeep
+*.pth
+*.pt
+*.log
+.ipynb_checkpoints/

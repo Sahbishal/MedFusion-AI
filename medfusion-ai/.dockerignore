@@ -1,0 +1,8 @@
+.git
+.openai
+.state
+.venv
+data
+checkpoints
+**/__pycache__
+dist/medfusion-ai-source.zip
