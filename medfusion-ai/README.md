@@ -38,6 +38,7 @@ For the MRI and X-ray datasets the parser recursively discovers class folders. F
 
 Optional automatic download (install kaggle and configure your own credentials first, check license):
 
+
 ```bash
 python -m pip install kaggle
 python scripts/download_datasets.py brain_mri
