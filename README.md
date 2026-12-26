@@ -1,3 +1,5 @@
 An explainable modality-adaptive deep learning research platform for multi-disease medical image classification.
 
 MedFusion-Net is an experimental neural network, not a proven novel algorithm or clinically validated diagnostic device. Use publicly available, authorized, de-identified medical images only. No trained checkpoints, medical datasets, research metrics or clinical claims are included.
+
+<img width="1868" height="757" alt="Screenshot_26-12-2026_111911_medfusion-ai helpfullily16 chatgpt site" src="https://github.com/user-attachments/assets/94478c9a-4841-4255-9a61-7a5e2fa553a3" />
