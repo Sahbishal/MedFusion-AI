@@ -9,7 +9,6 @@ MedFusion-Net is an experimental neural network, not a proven novel algorithm or
 Install Python 3.11 or 3.12 and unzip this project. In the project directory:
 
 
-
 ```bash
 python -m venv .venv
 # Windows PowerShell:
