@@ -71,6 +71,7 @@ python -m ml.data dermoscopy data/raw/dermoscopy
 python -m ml.train --modalities brain_mri chest_xray retina dermoscopy --epochs 30
 ```
 
+
 The single shared model is saved to per-modality checkpoint pairs, calibrated independently per task. Train on identical manifests for all comparison runs. Keep the test split untouched while selecting architectures/hyperparameters. The included Colab notebook shows the basic workflow. You must arrange dataset and GPU access yourself.
 
 ### Baselines and ablation studies
