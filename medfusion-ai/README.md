@@ -105,6 +105,7 @@ Database volumes and local analysis-image storage are persistent. Docker has not
 
 ## Tests
 
+
 ```bash
 python -m unittest discover -s tests -v
 node --check dist/app.js
