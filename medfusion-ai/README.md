@@ -24,7 +24,6 @@ Default database is local SQLite under .state/. The included PostgreSQL Docker c
 
 ## Datasets
 
-
 Read source terms before use. These links point to commonly used research datasets; current licenses, data access and exact layouts have not been checked here. Kaggle may require an account or acceptance of the competition terms.
 
 | Modality | Dataset source | Required location / labels |
