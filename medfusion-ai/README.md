@@ -42,6 +42,7 @@ python -m pip install kaggle
 python scripts/download_datasets.py brain_mri
 ```
 
+
 ## Train a first model
 Use a GPU if available. For GPU install, choose the compatible PyTorch and torchvision distributions for your CUDA/runtime from https://pytorch.org/get-started/locally/; then install the other dependencies. CPU works for small smoke tests but full training is likely slow.
 
