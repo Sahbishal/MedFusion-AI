@@ -17,7 +17,6 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
 ```
-
 Open **http://127.0.0.1:8000**. API docs: **http://127.0.0.1:8000/docs**. Sign in using the account button and register a local research account. The interface works before training; the Analyze button remains disabled while the relevant model is unavailable. The hosted static preview is intentionally disconnected from the Python backend and does not transmit selected images.
 
 Default database is local SQLite under .state/. The included PostgreSQL Docker configuration is optional. Set MEDFUSION_SECRET to a long randomly generated secret to preserve tokens across server restarts (without it an ephemeral secret is generated). Set MEDFUSION_STATE to a private storage path. Local-only use is recommended. Do not expose this research prototype on the public internet.
