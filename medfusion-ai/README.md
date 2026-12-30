@@ -90,6 +90,7 @@ Register a dedicated specialist account locally. From the project directory, an 
 python -m backend.manage specialist@example.org --role specialist
 ```
 
+
 Sign out and sign in again. Authorized specialists can view the review queue, view stored medical research images, and record agreement/disagreement or uncertainty. Users can view and delete their own analysis records and download reports.
 
 ## Docker and PostgreSQL (optional)
