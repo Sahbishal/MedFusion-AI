@@ -110,7 +110,6 @@ python -m unittest discover -s tests -v
 node --check dist/app.js
 ```
 
-
 The tests use generated non-medical image fixtures exclusively to exercise validation and duplicate detection. Fixtures are not training samples. The local application refuses to serve a prediction without an evaluated checkpoint. Unit tests verify account flow, unauthorized access, specialist role protection and missing-model behavior. The PyTorch shape test runs only when torch is installed.
 
 ## Architecture and scope
